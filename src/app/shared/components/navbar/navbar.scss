@@ -1,0 +1,47 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background-color: #242424;
+    color: #ffffff;
+}
+
+.logo{
+    color: #d6ad60;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.navigation{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a,
+.navbar-actions a{
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.navigation a:hover,
+.navbar-actions a:hover,
+.navigation a.active{
+    color: #d6ad60;
+}
+
+.navbar-actions{
+    display: flex;
+    align-items: center;
+    gap: 20px;      
+}   
+
+.reservation-link{
+    border: 1px solid #d6ad60;
+    padding: 10px 16px;
+    border-radius: 4px;
+}

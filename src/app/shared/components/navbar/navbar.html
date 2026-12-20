@@ -1,0 +1,27 @@
+<header class="navbar">
+    <a routerLink="/" class="logo">
+        ZENJIRO
+    </a>
+    <nav class="navigation">
+        <a 
+        routerLink="/home"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >
+            Home
+        </a>
+        <a routerLink="/menu" routerLinkActive="active">Menu</a>
+        <a routerLink="/about" routerLinkActive="active">About</a>
+        <a routerLink="/contact" routerLinkActive="active">Contact</a>
+       
+    </nav>
+
+    <div class="navbar-actions">
+        <a routerLink="/reservation" class="reservation-link">
+            Book a Table
+        </a>
+        <a routerLink="/cart" class="cart-link">
+            Cart
+        </a>
+    </div>
+</header>
